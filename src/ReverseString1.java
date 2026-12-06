@@ -27,6 +27,7 @@ public class ReverseString1 {
         System.out.println(stringBuffer.length());
         StringBuffer revAnimals =  stringBuffer.reverse();
         System.out.println(revAnimals);
+        System.out.println(revAnimals);
     }
 
 }
