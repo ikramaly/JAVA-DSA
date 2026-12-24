@@ -6,14 +6,17 @@ public class Rivision1 {
         obj1.display();
         obj1.display();
         Demo1.main(args);
+        Demo1 obj2 = new Demo1();
+        obj2.show1();
+        System.out.println(obj2.show1());
     }
-    public void display(){
+     public void display(){
         System.out.println("Hello My Name is Ikram Ali.");
     }
 
 }
 class Demo1{
-    public int show1(){
+     int show1(){
         return 1+2;
     }
 
