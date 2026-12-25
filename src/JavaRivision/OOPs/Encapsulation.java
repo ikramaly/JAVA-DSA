@@ -11,5 +11,6 @@ public class Encapsulation {
     void showBalance(){
 //        balance = 4000;
         System.out.println("Balance is : "+balance);
+        System.out.println("Balance is : "+balance);
     }
 }
