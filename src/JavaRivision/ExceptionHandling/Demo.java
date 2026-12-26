@@ -7,25 +7,27 @@ import java.io.IOException;
 
 public class Demo {
     public static void main(String[] args) {
-        System.out.println("main() is calling ------------");
         try {
-            m1();
+            withdraw(5660);
+            withdraw(5660);
         }catch (Exception e){
             System.out.println(e.getMessage());
-        }finally {
-            System.out.println("Finally error caught.");
         }
     }
-    static void m1() throws FileNotFoundException{
-        System.out.println("m1() is calling......");
-        m2();
+    static void withdraw(int money) throws Exception{
+        if (money>500){
+            try {
+                throw new Exception("Insufficient Balance.");
+            }catch (Exception e){
+                System.out.println(e.getMessage());
+            }
+        }if(money<=500 && money>0){
+            throw new Exception("withdraw success.");
+        }if(money<0) {
+            throw new Exception("Invalid Amount.");
+        }
     }
-    static void m2() throws FileNotFoundException{
-        System.out.println("m2() is calling -----------");
-        m3();
-    }
-    static void m3() throws FileNotFoundException{
-        System.out.println("m3() method is calling.....");
-        FileReader fileReader = new FileReader("ikram.txt");
-    }
+
+
+
 }
