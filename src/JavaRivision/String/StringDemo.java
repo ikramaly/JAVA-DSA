@@ -3,14 +3,13 @@ package JavaRivision.String;
 public class StringDemo {
     public static void main(String[] args) {
         // there is two-way of creating the string in java.
-        String name = "Ikram";
-        String name1 = new String("Ikram");
-        String name2 = "Python";
-        String name3 = new String("Python");
-//        System.out.println(name.hashCode());
-        System.out.println(name.equals(name1)+" "+name.hashCode());// true
-        System.out.println(name1.equals(name2)+" "+name1.hashCode());// false
-        System.out.println(name2.equals(name3)+" "+name2.hashCode()+" : "+ name3.hashCode());//true
+        String name = "Ikram"; // SCP memory
+//        name.concat(" Ali");
+       String name2 = name.concat("Ali");// here new object created successfully. it means name obj will be replaced with name2 and name go to garbage collection. // heap and SCP Both
+        System.out.println("name : "+name);
+        System.out.println("name2 : "+name2);
+
+
 
 
     }
