@@ -6,23 +6,26 @@ public class RunnableTask {
         OddThread oddThread = new OddThread();
         Thread t1 = new Thread(evenThread);
         Thread t2 = new Thread(oddThread);
-        t2.start();
+        t1.setName("Thread-t1");
+        t2.setName("Thread-t2");
+        t1.setPriority(Thread.MIN_PRIORITY);// it have min prio.
+        t2.setPriority(Thread.MAX_PRIORITY);// it have max prio
         t1.start();
+        t2.start();
+//        t2.start();
+//        t2.start();
+
     }
 }
 class EvenThread implements Runnable{
     @Override
     public void run() {
-        for (int i =2;i<=10; i+=2){
-            System.out.println("Even : "+i);
-        }
+        System.out.println(Thread.currentThread().getPriority());
     }
 }
 class OddThread implements Runnable{
     @Override
     public void run() {
-        for (int i =1;i<=10; i+=2){
-            System.out.println("Odd : "+i);
-        }
+        System.out.println(Thread.currentThread().getPriority());
     }
 }
